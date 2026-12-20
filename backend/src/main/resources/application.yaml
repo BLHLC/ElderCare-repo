@@ -4,6 +4,8 @@ server:
 spring:
   datasource:
     url: jdbc:mysql://localhost:3306/eldercare?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
-    username: BLHLC
-    password: BLHLC0217
+    username: your_username
+    password: your_password
     driver-class-name: com.mysql.cj.jdbc.Driver
+  profiles:
+    active: dev
